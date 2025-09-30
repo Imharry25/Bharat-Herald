@@ -98,7 +98,7 @@ The dataset consists of **6 structured CSVs**:
 
 ---
 ## 📊 Interactive Dashboard  
-👉 [View the Live Power BI Dashboard]([https://app.powerbi.com/view?r=example-public-link](https://app.powerbi.com/groups/me/reports/52c65248-71cb-48ca-b170-ce605f72b192/507309c9c09d30582745?experience=power-bi))  
+👉 [View the Live Power BI Dashboard](https://app.powerbi.com/groups/me/reports/52c65248-71cb-48ca-b170-ce605f72b192/507309c9c09d30582745?experience=power-bi)
 
 ## 📸 Dashboard Snapshots  
 *(Optional: Add screenshots of your Power BI dashboard or charts here)*  
